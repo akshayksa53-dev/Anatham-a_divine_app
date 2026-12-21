@@ -1,0 +1,26 @@
+{
+  "name": "anantham-booking-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/app.js && node --check src/server.js && node --check scripts/import-pandit-codes.js && node --check scripts/import-pooja-samagri.js && node --check generate_maps.js && node --check generate_catalog_pandits.cjs",
+    "test": "node --test test/*.test.js",
+    "import-pandit-codes": "node scripts/import-pandit-codes.js",
+    "import-pooja-samagri": "node scripts/import-pooja-samagri.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "nodemailer": "^10.6.6",
+    "pg": "^8.13.1",
+    "xlsx": "^0.18.5"
+  }
+}
